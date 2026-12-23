@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update the URL below to your live domain before publishing
+Sitemap: https://devmulani7976-dev.github.io/Dev-Mulani/sitemap.xml
