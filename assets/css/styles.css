@@ -1209,16 +1209,22 @@ p {
 }
 
 .service-icon {
-  width: 52px;
-  height: 52px;
-  border-radius: 14px;
+  width: 56px;
+  height: 56px;
+  border-radius: 15px;
   display: grid;
   place-items: center;
   background: var(--gradient-soft);
   border: 1px solid rgba(52, 120, 246, 0.16);
   color: var(--accent-blue-dark);
   margin-bottom: 1.25rem;
-  transition: background var(--transition-base), color var(--transition-base);
+  transition: background var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base), transform var(--transition-base), color var(--transition-base);
+}
+
+.service-icon--brand {
+  background: #FFFFFF;
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 4px 14px rgba(16, 21, 46, 0.06);
 }
 
 .service-card:hover .service-icon {
@@ -1227,9 +1233,32 @@ p {
   border-color: transparent;
 }
 
+.service-card:hover .service-icon--brand {
+  background: #FFFFFF;
+  color: inherit;
+  border-color: rgba(52, 120, 246, 0.35);
+  box-shadow: 0 10px 24px rgba(52, 120, 246, 0.14);
+  transform: scale(1.05);
+}
+
 .service-icon svg {
-  width: 24px;
-  height: 24px;
+  width: 28px;
+  height: 28px;
+}
+
+.service-icon--meta svg {
+  width: 34px;
+  height: 23px;
+}
+
+.service-icon--gads svg {
+  width: 30px;
+  height: 27px;
+}
+
+.service-icon--web svg {
+  width: 32px;
+  height: 28px;
 }
 
 .service-card h3 {
