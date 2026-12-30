@@ -930,8 +930,8 @@ p {
 }
 
 .float-badge-icon {
-  width: 28px;
-  height: 28px;
+  width: 30px;
+  height: 30px;
   border-radius: 8px;
   display: grid;
   place-items: center;
@@ -940,14 +940,30 @@ p {
   flex-shrink: 0;
 }
 
+.float-badge-icon--brand {
+  background: #FFFFFF;
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 2px 6px rgba(16, 21, 46, 0.06);
+}
+
 .float-badge-icon--purple {
   background: rgba(130, 87, 229, 0.12);
   color: var(--accent-purple-dark);
 }
 
 .float-badge-icon svg {
-  width: 15px;
+  width: 19px;
+  height: 19px;
+}
+
+.float-badge-icon--meta svg {
+  width: 22px;
   height: 15px;
+}
+
+.float-badge-icon--gads svg {
+  width: 20px;
+  height: 18px;
 }
 
 .float-badge--tl {
